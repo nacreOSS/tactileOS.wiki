@@ -16,7 +16,7 @@ When echo is enabled, the firmware echoes the command name and `=` but never the
 | `AT+ECHO=1` | Enable command echo. |
 | `AT+ECHO=0` | Disable command echo. |
 
-Echo is enabled by default after boot. The `AT+ECHO=0/1` command itself follows the current echo setting; setting echo off produces no command echo, and setting it back on while off also produces no command echo.
+Echo is enabled by default until a preference is saved. `AT+ECHO=0/1` stores the setting in NVS, so it persists across reboots. The `AT+ECHO=0/1` command itself follows the current echo setting; setting echo off produces no command echo, and setting it back on while off also produces no command echo. If NVS cannot save the change, the command returns `ECHO_SAVE_FAILED` and keeps the previous runtime setting.
 
 ## Response format
 

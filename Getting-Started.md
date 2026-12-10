@@ -42,7 +42,7 @@ To leave `idf.py monitor`, press `Ctrl+]`.
 
 The AT interface uses UART0 at **115200 baud, 8 data bits, no parity, 1 stop bit**. Firmware configures GPIO1 as TX and GPIO3 as RX. On most development boards, connecting USB also connects this UART through the onboard bridge.
 
-Send one command followed by carriage return (`CR`), line feed (`LF`), or `CRLF`. The default echo setting is enabled, but arguments after `=` are intentionally not echoed. See [[AT Commands]].
+Send one command followed by carriage return (`CR`), line feed (`LF`), or `CRLF`. Echo defaults to enabled on first boot; the `AT+ECHO=0/1` preference is saved to NVS and survives reboot. Arguments after `=` are intentionally not echoed. See [[AT Commands]].
 
 ## First checks
 
