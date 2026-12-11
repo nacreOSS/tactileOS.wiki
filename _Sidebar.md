@@ -12,4 +12,5 @@
   - [[Joystick Mouse]]
   - [[LED Blinker]]
   - [[Numpad]]
+  - [[MQTT LED]]
 - [[Troubleshooting]]

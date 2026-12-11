@@ -62,6 +62,10 @@ Check the broker URI scheme, host, port, username, and password. Use `mqtts://` 
 
 Check the exact topic and whether the broker publishes only future changes. Some feed services require a special `/get` topic to request the latest value. Check that the client emitted `+MQTT:CONNECTED` before subscribing.
 
+### MQTT LED does not change GPIO2
+
+Check that the MQTT LED startup applet is selected, the broker is connected, and `AT+MQTTSUB` subscribed to the topic receiving the command. Publish the exact lowercase payload `ledon` or `ledoff`, without quotes, whitespace, or a newline. This applet ignores other payloads and fragmented MQTT messages.
+
 ### Wi-Fi affects BLE timing
 
 Wi-Fi and BLE share the ESP32's 2.4 GHz radio. Both can remain active, but bursts of Wi-Fi traffic may affect BLE latency. Reduce request frequency if a real-time HID applet feels delayed.
