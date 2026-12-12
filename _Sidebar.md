@@ -13,4 +13,5 @@
   - [[LED Blinker]]
   - [[Numpad]]
   - [[MQTT LED]]
+  - [[MQTT RGB LED]]
 - [[Troubleshooting]]
