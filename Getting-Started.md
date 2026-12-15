@@ -1,11 +1,11 @@
 # Getting Started
 
-This guide builds and flashes tactileOS to an ESP32-WROOM. The project currently documents ESP-IDF 6.1.
+This guide builds and flashes tactileOS to an ESP32. The project currently documents ESP-IDF 6.1.
 
 ## Requirements
 
 - ESP-IDF 6.1 installed and exported in the shell.
-- An ESP32-WROOM development board with a USB-to-UART bridge.
+- An ESP32 development board with a USB-to-UART bridge.
 - A USB cable that supports data.
 - A serial terminal such as `idf.py monitor`, `screen`, or `picocom`.
 

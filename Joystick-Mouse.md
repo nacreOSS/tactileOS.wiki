@@ -4,7 +4,7 @@ The Joystick Mouse applet advertises a BLE HID mouse named **tactileOS Mouse**. 
 
 ## Hardware
 
-On the ESP32-WROOM, the applet uses:
+The applet uses these ESP32 pins:
 
 | Signal | ESP32 connection |
 | --- | --- |

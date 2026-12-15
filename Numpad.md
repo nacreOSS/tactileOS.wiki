@@ -11,7 +11,7 @@ The Numpad applet scans a 4×4 switch matrix and sends key presses as a BLE HID 
 
 ## Wiring
 
-The default pin map was selected to fit the right-side header of a 30-pin WROOM-based ESP32 DevKit V1:
+The default pin map fits the right-side header of a 30-pin ESP32 DevKit V1:
 
 | Matrix role | ESP32 pins |
 | --- | --- |

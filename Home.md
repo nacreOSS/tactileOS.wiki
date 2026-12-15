@@ -1,6 +1,6 @@
 # tactileOS Wiki
 
-Welcome to the documentation for **tactileOS**, ESP-IDF firmware for the ESP32-WROOM. The firmware provides a UART AT command interface, shared Bluetooth services, Wi-Fi, HTTP/S and MQTT clients, and one selectable startup applet.
+Welcome to the documentation for **tactileOS**, ESP-IDF firmware for the ESP32. The firmware provides a UART AT command interface, shared Bluetooth services, Wi-Fi, HTTP/S and MQTT clients, and one selectable startup applet.
 
 ## Start here
 
